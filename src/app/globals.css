@@ -1,26 +1,79 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy-950: #05131e;
+  --color-navy-900: #081c2b;
+  --color-navy-800: #0c293f;
+  --color-navy-700: #133956;
+  --color-brand-red: #e30613;
+  --color-brand-red-dark: #b9040f;
+  --color-brand-gold: #c5a059;
+  --color-charcoal: #1e293b;
+  --color-slate-grey: #475569;
+  --color-light-grey: #f3f5f8;
+  --color-border-grey: #e2e8f0;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Architectural Blueprint Grid Texture (Light) */
+.bg-architectural-grid {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(to right, rgba(8, 28, 43, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(8, 28, 43, 0.045) 1px, transparent 1px),
+    linear-gradient(to right, rgba(227, 6, 19, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(227, 6, 19, 0.03) 1px, transparent 1px);
+  background-size: 28px 28px, 28px 28px, 140px 140px, 140px 140px;
+}
+
+/* Architectural Blueprint Grid Texture (Soft Grey) */
+.bg-architectural-grey {
+  background-color: #f3f5f8;
+  background-image:
+    linear-gradient(to right, rgba(8, 28, 43, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(8, 28, 43, 0.055) 1px, transparent 1px),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(8, 28, 43, 0.015) 0px,
+      rgba(8, 28, 43, 0.015) 1px,
+      transparent 1px,
+      transparent 18px
+    );
+  background-size: 32px 32px, 32px 32px, auto;
+}
+
+/* Dark Navy Geometric Facet Texture */
+.bg-navy-geometric {
+  background-color: #081c2b;
+  background-image:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.03) 25%, transparent 25%),
+    linear-gradient(225deg, rgba(227, 6, 19, 0.05) 25%, transparent 25%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px, 64px 64px, 32px 32px, 32px 32px;
+}
+
+/* Brochure Diagonal Clip Shapes */
+.clip-diagonal-br {
+  clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%);
+}
+
+.clip-diagonal-tr {
+  clip-path: polygon(0 0, 92% 0, 100% 100%, 0 100%);
+}
+
+.clip-ribbon-angle {
+  clip-path: polygon(8% 0, 100% 0, 92% 100%, 0% 100%);
 }
