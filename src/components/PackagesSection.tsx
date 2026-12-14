@@ -154,8 +154,8 @@ export function PackagesSection() {
                   Interactive Construction Cost Estimator
                 </h3>
                 <p className="text-xs text-slate-300">
-                  Adjust your planned built-up area (sq.ft) to estimate across
-                  all three verified packages.
+                  Adjust your planned built-up area (sq.ft) to compare estimates
+                  across all three packages.
                 </p>
               </div>
             </div>

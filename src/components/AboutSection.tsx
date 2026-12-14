@@ -30,7 +30,7 @@ const APPROACH_STEPS = [
     step: "04",
     title: "Interiors, Finishing & Handover",
     detail:
-      "Custom false ceilings, interior wood works, final inspections, and timely peaceful handover.",
+      "Custom false ceilings, interior wood works, final inspections, and timely, peaceful handover.",
   },
 ];
 
@@ -167,7 +167,7 @@ export function AboutSection() {
                   </h4>
                 </div>
                 <p className="text-sm text-slate-600 leading-relaxed">
-                  To deliver Vasthu-harmonious, cost-transparent residential and
+                  To deliver Vasthu-compliant, cost-transparent residential and
                   commercial spaces backed by sound engineering, timely handover,
                   and uncompromising craftsmanship.
                 </p>

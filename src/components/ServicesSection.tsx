@@ -143,7 +143,7 @@ export function ServicesSection() {
                 All Consultant &amp; Specialized Execution Services
               </h3>
               <p className="text-sm text-slate-600 mt-1">
-                Avail individual technical services or combine them into a full
+                Choose individual technical services or combine them into a full
                 turnkey construction package.
               </p>
             </div>

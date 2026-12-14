@@ -121,7 +121,7 @@ export function FounderSection() {
                   review, and active construction site.
                 </p>
                 <p>
-                  From accurate land surveying, Vasthu-harmonious floor plans,
+                  From accurate land surveying, Vasthu-compliant floor plans,
                   and structural engineering designs to disciplined execution and
                   refined interior wood works, his hands-on leadership ensures
                   transparent pricing and dependable workmanship across Budwel,

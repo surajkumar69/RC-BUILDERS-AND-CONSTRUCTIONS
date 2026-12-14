@@ -17,7 +17,7 @@ export const COMPANY_INFO = {
     secondaryPhone: "99487 53878",
     secondaryPhoneHref: "+919948753878",
     whatsappNumber: "919182970033",
-    email: "rcbuilders2211@gmail.com",
+    email: "rcbuildersandconstructions@gmail.com",
     address:
       "H.No: 1-2-110/4, Plot No. 20, Sri Krishna Colony, Near Sri Krishna Temple, Budwel, Rajendranagar, Hyderabad – 500030.",
     shortLocation: "Budwel, Rajendranagar, Hyderabad – 500030",
@@ -230,7 +230,7 @@ export const CONSTRUCTION_PACKAGES: ConstructionPackage[] = [
       "Custom Architectural Plans & 3D Building Elevation",
       "Vasthu Consultation integrated into layout planning",
       "Enhanced structural finishes, flooring & bathroom fittings",
-      "Dedicated terrace & wet-area water-proofing treatment",
+      "Dedicated terrace & wet-area waterproofing treatment",
       "Site supervision by B.Tech Civil Engineering leadership",
     ],
   },
@@ -244,10 +244,10 @@ export const CONSTRUCTION_PACKAGES: ConstructionPackage[] = [
     summary:
       "Comprehensive luxury construction experience featuring superior specifications, bespoke architectural elevation, and refined interior readiness.",
     highlights: [
-      "Bespoke Architectural, Structural & Elevation suite",
+      "Bespoke Architectural, Structural & Elevation Suite",
       "Designer False Ceiling & Interior Design coordination",
       "Premium-grade flooring, joinery & sanitary selections",
-      "Comprehensive water-proofing & structural quality audits",
+      "Comprehensive waterproofing & structural quality audits",
       "Priority turnkey execution & housing loan documentation support",
     ],
   },
@@ -286,7 +286,7 @@ export const PROJECT_SHOWCASE: ProjectShowcaseItem[] = [
     locationTag: "Luxury Residential Elevation",
     imagePath: "/images/projects/luxury-villa.jpg",
     description:
-      "Two-story contemporary villa combining crisp white architectural stucco with vertical timber louvers, natural stone feature columns, and shaded portico.",
+      "Two-storey contemporary villa combining crisp white architectural stucco with vertical timber louvers, natural stone feature columns, and shaded portico.",
     scopeTags: ["Floor Plans", "Structural Design", "Vasthu Compliant"],
   },
   {
@@ -296,7 +296,7 @@ export const PROJECT_SHOWCASE: ProjectShowcaseItem[] = [
     locationTag: "Independent Duplex Design",
     imagePath: "/images/projects/contemporary-house.jpg",
     description:
-      "Independent urban residence showcasing a dramatic double-height glazed staircase atrium, rooftop wooden-slat pergola terrace, and stone-clad boundary.",
+      "Independent urban residence showcasing a dramatic double-height glazed staircase atrium, rooftop wooden-slat pergola terrace, and stone-clad boundary wall.",
     scopeTags: ["Building Elevation", "Water-Proofing", "Turnkey Build"],
   },
   {
