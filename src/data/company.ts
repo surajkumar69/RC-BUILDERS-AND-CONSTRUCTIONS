@@ -203,8 +203,8 @@ export const CONSTRUCTION_PACKAGES: ConstructionPackage[] = [
   {
     id: "budget",
     name: "Budget Package",
-    pricePerSqFt: 1349,
-    priceLabel: "₹1,349",
+    pricePerSqFt: 1799,
+    priceLabel: "₹1,799",
     badge: "Economical Turnkey",
     featured: false,
     summary:
@@ -220,8 +220,8 @@ export const CONSTRUCTION_PACKAGES: ConstructionPackage[] = [
   {
     id: "silver",
     name: "Silver Package",
-    pricePerSqFt: 1499,
-    priceLabel: "₹1,499",
+    pricePerSqFt: 1999,
+    priceLabel: "₹1,999",
     badge: "Most Preferred",
     featured: true,
     summary:
@@ -237,8 +237,8 @@ export const CONSTRUCTION_PACKAGES: ConstructionPackage[] = [
   {
     id: "gold",
     name: "Gold Package",
-    pricePerSqFt: 1799,
-    priceLabel: "₹1,799",
+    pricePerSqFt: 2199,
+    priceLabel: "₹2,199",
     badge: "Luxury Signature",
     featured: false,
     summary:
@@ -259,6 +259,7 @@ export interface ProjectShowcaseItem {
   category:
     | "Luxury Villas"
     | "Contemporary Homes"
+    | "Apartments"
     | "Commercial"
     | "Interiors"
     | "Engineering & Planning";
@@ -266,9 +267,120 @@ export interface ProjectShowcaseItem {
   imagePath: string;
   description: string;
   scopeTags: string[];
+  portrait?: boolean;
 }
 
 export const PROJECT_SHOWCASE: ProjectShowcaseItem[] = [
+  {
+    id: "budwel-g2-residence",
+    title: "Completed G+2 Independent Residence",
+    category: "Contemporary Homes",
+    locationTag: "Completed Site Photo • Hyderabad",
+    imagePath: "/images/projects/rc-real-g2-residence.jpg",
+    description:
+      "Real-site completed G+2 independent home featuring charcoal and maroon tile border frames, vertical wooden top-balcony slats, tempered glass lower balcony, and custom geometric steel gate.",
+    scopeTags: ["Completed Project", "Turnkey Build", "Elevation"],
+    portrait: true,
+  },
+  {
+    id: "g3-red-grey-residence",
+    title: "G+3 Red & Grey Vertical Louver Elevation",
+    category: "Contemporary Homes",
+    locationTag: "Modern Residential Elevation",
+    imagePath: "/images/projects/rc-g3-red-grey-elevation.jpg",
+    description:
+      "Multi-floor independent residence styled with bold diagonal crimson facade accents, light grey grooved cladding, vertical metal louver screen, and wooden-panel dual gate.",
+    scopeTags: ["Building Elevation", "G+3 Residence", "Turnkey Build"],
+    portrait: true,
+  },
+  {
+    id: "multi-block-apartment-complex",
+    title: "Multi-Block G+3 Apartment Development",
+    category: "Apartments",
+    locationTag: "Residential Apartment Complex",
+    imagePath: "/images/projects/rc-apartment-complex.jpg",
+    description:
+      "Large-scale G+3 residential apartment blocks articulated with double-height portal frames in warm terracotta, ochre, white, and charcoal tones across an open community frontage.",
+    scopeTags: ["Apartment Construction", "Structural Design", "Layouts"],
+    portrait: true,
+  },
+  {
+    id: "corner-peach-slate-villa",
+    title: "Corner Peach & Slate Duplex Villa",
+    category: "Luxury Villas",
+    locationTag: "Corner Plot Villa Design",
+    imagePath: "/images/projects/rc-corner-peach-slate-villa.jpg",
+    description:
+      "Spacious corner residential building pairing warm peach plaster, dark slate grey balcony frames, stacked stone recessed walls, stainless steel railings, and a decorative laser-cut gate.",
+    scopeTags: ["Corner Plot", "Architectural Plans", "Turnkey Build"],
+    portrait: true,
+  },
+  {
+    id: "g2-beige-stone-elevation",
+    title: "G+2 Textured Beige & Stone Residence",
+    category: "Contemporary Homes",
+    locationTag: "Independent Home Elevation",
+    imagePath: "/images/projects/rc-g2-beige-stone-house.jpg",
+    description:
+      "Refined three-level urban residence combining textured sandstone-beige stucco, crisp white perimeter frames, stone-clad balcony piers, Ganesha wall relief, and dark horizontal slat gate.",
+    scopeTags: ["Vasthu Compliant", "Building Elevation", "G+2 Build"],
+    portrait: true,
+  },
+  {
+    id: "jaali-porthole-duplex",
+    title: "CNC Jaali & Wood-Clad Duplex Home",
+    category: "Luxury Villas",
+    locationTag: "Designer Duplex Elevation",
+    imagePath: "/images/projects/rc-jaali-porthole-duplex.jpg",
+    description:
+      "Expressive modern duplex showcasing a dark CNC geometric jaali screen, horizontal timber cladding bands, glass balcony balustrades, and circular accent facade cutouts.",
+    scopeTags: ["Custom Elevation", "Glass Balustrades", "Turnkey Build"],
+    portrait: true,
+  },
+  {
+    id: "terracotta-fin-duplex",
+    title: "Compact Terracotta-Fin Duplex",
+    category: "Contemporary Homes",
+    locationTag: "Modern Duplex Residence",
+    imagePath: "/images/projects/rc-modern-terracotta-duplex.jpg",
+    description:
+      "Compact G+1 home defined by a cantilevered brown porch frame, vertical backlit terracotta louver fins, textured stone pier cladding, glass railing, and slate-blue steel gate.",
+    scopeTags: ["Compact Plot", "3D Elevation", "Modern Duplex"],
+    portrait: true,
+  },
+  {
+    id: "single-floor-charcoal-home",
+    title: "Single-Floor Charcoal & Fluted Home",
+    category: "Contemporary Homes",
+    locationTag: "Independent Ground-Floor Home",
+    imagePath: "/images/projects/rc-single-floor-charcoal-home.jpg",
+    description:
+      "Clean ground-floor residence uniting vertical fluted cream wall panels, bold charcoal geometric framing, tall timber-slat feature entry, and sheltered stone-clad sit-out veranda.",
+    scopeTags: ["Single Floor", "Exterior Cladding", "Turnkey Build"],
+    portrait: true,
+  },
+  {
+    id: "blue-teak-corner-residence",
+    title: "Royal Blue & Teak Corner Residence",
+    category: "Luxury Villas",
+    locationTag: "Multi-Level Corner Elevation",
+    imagePath: "/images/projects/rc-blue-teak-corner-house.jpg",
+    description:
+      "Distinctive corner G+2 building framed with royal blue structural bands, warm horizontal teak cladding, white vertical fins, circular balcony porthole, and granite entry steps.",
+    scopeTags: ["Corner Elevation", "G+2 Residence", "Structural Design"],
+    portrait: true,
+  },
+  {
+    id: "crimson-frame-modern-home",
+    title: "Crimson Frame Contemporary Residence",
+    category: "Contemporary Homes",
+    locationTag: "Modern Family Residence",
+    imagePath: "/images/projects/rc-crimson-frame-residence.jpg",
+    description:
+      "Crisp G+1 independent home highlighted by a continuous deep crimson architectural border, rough grey concrete gate portal, recessed stone balcony wall, and dual timber gates.",
+    scopeTags: ["Building Elevation", "G+1 Home", "Turnkey Build"],
+    portrait: true,
+  },
   {
     id: "twilight-luxury-residence",
     title: "Cantilevered Twilight Residence",
@@ -358,7 +470,7 @@ export const WHY_CHOOSE_PILLARS = [
     index: "03",
     title: "Transparent Process",
     description:
-      "Clear per-square-foot construction packages (₹1,349, ₹1,499, ₹1,799), honest documentation, and zero hidden surprises.",
+      "Clear per-square-foot construction packages (₹1,799, ₹1,999, ₹2,199 onwards), honest documentation, and zero hidden surprises.",
   },
   {
     index: "04",

@@ -22,7 +22,7 @@ export function ContactSection() {
     name: "",
     phone: "",
     email: "",
-    interest: "Silver Package (₹1,499 / sq.ft)",
+    interest: "Silver Package (₹1,999 / sq.ft onwards)",
     plotArea: "",
     message: "",
   });

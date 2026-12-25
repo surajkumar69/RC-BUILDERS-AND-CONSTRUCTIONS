@@ -31,7 +31,7 @@ const HERO_PILLARS = [
   },
   {
     icon: IndianRupee,
-    label: "Packages from ₹1,349 / sq.ft",
+    label: "Packages from ₹1,799 / sq.ft",
     sub: "Budget, Silver & Gold Tiers",
   },
 ];
@@ -204,9 +204,9 @@ export function HeroSection() {
                       Budget
                     </p>
                     <p className="font-display font-extrabold text-base text-white mt-0.5">
-                      ₹1,349
+                      ₹1,799
                     </p>
-                    <p className="text-[10px] text-slate-400">per sq.ft</p>
+                    <p className="text-[10px] text-slate-400">per sq.ft+</p>
                   </a>
                   <a
                     href="#packages"
@@ -216,9 +216,9 @@ export function HeroSection() {
                       Silver
                     </p>
                     <p className="font-display font-extrabold text-base text-white mt-0.5">
-                      ₹1,499
+                      ₹1,999
                     </p>
-                    <p className="text-[10px] text-white/85">per sq.ft</p>
+                    <p className="text-[10px] text-white/85">per sq.ft+</p>
                   </a>
                   <a
                     href="#packages"
@@ -228,9 +228,9 @@ export function HeroSection() {
                       Gold
                     </p>
                     <p className="font-display font-extrabold text-base text-white mt-0.5">
-                      ₹1,799
+                      ₹2,199
                     </p>
-                    <p className="text-[10px] text-slate-400">per sq.ft</p>
+                    <p className="text-[10px] text-slate-400">per sq.ft+</p>
                   </a>
                 </div>
                 <p className="text-xs text-slate-300 pt-1">

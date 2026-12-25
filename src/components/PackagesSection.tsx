@@ -29,6 +29,22 @@ export function PackagesSection() {
           subtitle="Choose the construction tier aligned with your budget and architectural goals — clear per-square-foot pricing with zero hidden charges."
         />
 
+        {/* Official Uploaded RC Builders Rate Card Banner */}
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 0.5 }}
+          className="mb-12 mx-auto max-w-5xl rounded-sm overflow-hidden border-2 border-[#081C2B] bg-[#0B0920] shadow-2xl"
+        >
+          <img
+            src="/images/rc-pricing-banner.jpg"
+            alt="RC Builders and Constructions official rate card banner: Budget ₹1,799/sft onwards, Silver ₹1,999/sft onwards, Gold ₹2,199/sft onwards — S. Raju, B.Tech Civil Engineer, Budvel"
+            loading="lazy"
+            className="w-full h-auto block object-contain"
+          />
+        </motion.div>
+
         {/* Red & White Premium Pricing Cards */}
         <div className="grid lg:grid-cols-3 gap-7 items-stretch">
           {CONSTRUCTION_PACKAGES.map((pkg, idx) => {
@@ -85,7 +101,7 @@ export function PackagesSection() {
                         {pkg.priceLabel}
                       </span>
                       <span className="text-sm font-medium text-white/90">
-                        / sq.ft
+                        / sq.ft onwards
                       </span>
                     </div>
                   </div>

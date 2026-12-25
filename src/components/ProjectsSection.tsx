@@ -11,6 +11,7 @@ const PROJECT_FILTERS = [
   "All",
   "Luxury Villas",
   "Contemporary Homes",
+  "Apartments",
   "Commercial",
   "Interiors",
   "Engineering & Planning",
@@ -71,23 +72,19 @@ export function ProjectsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.4, delay: idx * 0.04 }}
-              className={`group bg-white border border-slate-200 rounded-sm overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col ${
-                selectedFilter === "All" && idx === 0 ? "md:col-span-2 lg:col-span-2" : ""
-              }`}
+              className="group bg-white border border-slate-200 rounded-sm overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col"
             >
               <div
                 className={`relative w-full overflow-hidden bg-[#081C2B] ${
-                  selectedFilter === "All" && idx === 0
-                    ? "aspect-[16/9]"
-                    : "aspect-[16/10]"
+                  project.portrait ? "aspect-[4/5]" : "aspect-[16/10]"
                 }`}
               >
                 <Image
                   src={project.imagePath}
                   alt={project.title}
                   fill
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 />
                 {/* Diagonal Badge Overlay */}
                 <div className="absolute top-3 left-3 bg-[#081C2B]/90 backdrop-blur-sm text-white px-3 py-1.5 rounded-sm border-l-4 border-[#E30613]">
@@ -146,13 +143,13 @@ export function ProjectsSection() {
             className="bg-white max-w-4xl w-full rounded-sm overflow-hidden shadow-2xl border-t-4 border-[#E30613]"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="relative aspect-[16/9] w-full bg-[#081C2B]">
+            <div className="relative h-[62vh] max-h-[600px] w-full bg-[#081C2B]">
               <Image
                 src={lightboxItem.imagePath}
                 alt={lightboxItem.title}
                 fill
                 sizes="900px"
-                className="object-cover"
+                className="object-contain"
               />
               <button
                 type="button"
